@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #fff0f5, #ffe4e1);
+  text-align: center;
+}
+
+header {
+  padding: 30px;
+  background: #ff69b4;
+  color: white;
+}
+
+.banner {
+  padding: 30px;
+  background: white;
+}
+
+.btn {
+  background: #ff1493;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.promo {
+  font-weight: bold;
+  color: #ff1493;
+  margin-top: 10px;
+}
+
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  animation: subir 0.6s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.card span {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #ff1493;
+}
+
+button {
+  background: #ff69b4;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1493;
+}
+
+footer {
+  padding: 20px;
+  background: #ffb6c1;
+  color: white;
+}
+
+/* ANIMAÇÃO */
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
